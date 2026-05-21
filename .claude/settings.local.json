@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/ciarahargis/Desktop/Code/projects/calendar/client/public /Users/ciarahargis/Desktop/Code/projects/calendar/client/src /Users/ciarahargis/Desktop/Code/projects/calendar/server)"
+    ],
+    "additionalDirectories": [
+      "/Users/ciarahargis/Desktop/Code/projects/calendar/client"
+    ]
+  }
+}
